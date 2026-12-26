@@ -4,7 +4,7 @@ A cover prototype: a walnut-and-brass zoetrope for a portfolio. Twenty-four
 slats, twenty-four frames, three reels. Spin the drum, catch a frame, and draw a
 card from the plinth.
 
-**Live:** <https://jimmerioles.github.io/zoetrope/>
+**Live:** <https://jimmerioles.com/zoetrope/>
 
 ![The Zoetrope preview](./preview.webp)
 
